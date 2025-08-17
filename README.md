@@ -1,6 +1,6 @@
 # Rain House
 
-A simple OpenGL-based Python visualization that simulates rain falling on a house using PyOpenGL and GLUT.
+A simple OpenGL-based Python visualization that simulates rain falling on a house using PyOpenGL and GLUT. Some concepts of Geometric Transformation are also used.
 
 ## Features
 
