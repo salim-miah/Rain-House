@@ -9,6 +9,8 @@ A simple OpenGL-based Python visualization that simulates rain falling on a hous
 - Keyboard controls to change background and rain color
 - Special key controls to rotate the direction of the rain
 
+![Demo](assets/rainhouse-demo.gif)
+
 ## Requirements
 
 - Python 3.x
